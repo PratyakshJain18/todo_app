@@ -1,16 +1,68 @@
-# todo_app
+📝 Todo App
 
-A new Flutter project.
+A feature-rich task management application built with Flutter that helps users organize, prioritize, and track their daily tasks efficiently.
 
-## Getting Started
+✨ Features
+➕ Create new tasks
+✅ Mark tasks as completed
+🗑️ Delete tasks
+🏷️ Organize tasks using categories
+⚡ Assign priority levels (High, Medium, Low)
+📋 View and manage tasks in a clean interface
+📱 Responsive and user-friendly design
+🌐 Cross-platform support (Android, iOS, Web, Windows, Linux, macOS
 
-This project is a starting point for a Flutter application.
+🛠️ Tech Stack
+Flutter
+Dart
+Material Design
+Spring Boot
 
-A few resources to get you started if this is your first Flutter project:
+📂 Project Structure
+lib/
+├── models/
+├── screens/
+├── widgets/
+├── services/
+└── main.dart
+🚀 Getting Started
+Prerequisites
+Flutter SDK
+Dart SDK
+Android Studio or VS Code
+Installation
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Clone the repository:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+git clone https://github.com/PratyakshJain18/todo_app.git
+
+Navigate to the project directory:
+
+cd todo_app
+
+Install dependencies:
+
+flutter pub get
+
+Run the application:
+
+flutter run
+
+
+🎯 Future Enhancements
+Task reminders and notifications
+Due dates and deadlines
+Dark mode support
+Cloud synchronization
+Data backup and restore
+Advanced filtering and sorting
+
+👨‍💻 Author
+
+Pratyaksh Jain
+
+GitHub: https://github.com/PratyakshJain18
+
+⭐ Support
+
+If you found this project useful, consider giving it a star on GitHub.
