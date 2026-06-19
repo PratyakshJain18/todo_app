@@ -39,10 +39,11 @@ A modern task management application built with Flutter that helps users organiz
 ## 🧩 Project Structure
 
 - `models/` → Data models
-- `screens/` → Application screens
-- `widgets/` → Reusable UI components
+- `View/` → Application screens
+- `Utilities/` → Reusable UI components
 - `services/` → API communication and business logic
 - `main.dart` → Entry point of the application
+- `controllers` → Contains all the buisness logic
 
 ---
 
