@@ -1,68 +1,79 @@
-📝 Todo App
+# 📝 Todo App
 
-A feature-rich task management application built with Flutter that helps users organize, prioritize, and track their daily tasks efficiently.
+A modern task management application built with Flutter that helps users organize, prioritize, and manage their daily tasks efficiently. This repository contains the Flutter frontend of the project, which communicates with a Spring Boot backend via REST APIs.
 
-✨ Features
-➕ Create new tasks
-✅ Mark tasks as completed
-🗑️ Delete tasks
-🏷️ Organize tasks using categories
-⚡ Assign priority levels (High, Medium, Low)
-📋 View and manage tasks in a clean interface
-📱 Responsive and user-friendly design
-🌐 Cross-platform support (Android, iOS, Web, Windows, Linux, macOS
+---
 
-🛠️ Tech Stack
-Flutter
-Dart
-Material Design
-Spring Boot
+## ✨ Features
 
-📂 Project Structure
-lib/
-├── models/
-├── screens/
-├── widgets/
-├── services/
-└── main.dart
-🚀 Getting Started
-Prerequisites
-Flutter SDK
-Dart SDK
-Android Studio or VS Code
-Installation
+- Create new tasks
+- Update existing tasks
+- Delete tasks
+- Mark tasks as completed
+- Assign priority levels *(High, Medium, Low)*
+- Organize tasks using categories
+- Clean and intuitive user interface
+- Responsive design for multiple screen sizes
 
-Clone the repository:
+---
 
-git clone https://github.com/PratyakshJain18/todo_app.git
+## 📱 Frontend Highlights
 
-Navigate to the project directory:
+- Built using Flutter and Dart
+- Material Design UI
+- Responsive layouts
+- REST API integration
 
-cd todo_app
+---
 
-Install dependencies:
+## 🔗 Backend Integration
 
+- Connects to a Spring Boot backend
+- Uses REST APIs for task management
+- Supports CRUD operations through API calls
+
+> **Note:** This repository contains only the Flutter frontend. The Spring Boot backend is maintained separately.
+
+---
+
+## 🧩 Project Structure
+
+- `models/` → Data models
+- `screens/` → Application screens
+- `widgets/` → Reusable UI components
+- `services/` → API communication and business logic
+- `main.dart` → Entry point of the application
+
+---
+
+## 🛠 Tech Used
+
+- Flutter
+- Dart
+- Material Design
+- REST APIs
+- Spring Boot *(Backend)*
+
+---
+
+## 🚀 Setup Instructions
+
+1. Clone this repository
+2. Open the project in Android Studio or VS Code
+3. Install dependencies
+
+```bash
 flutter pub get
+```
 
-Run the application:
+4. Configure the backend API URL if required
+5. Run the application
 
+```bash
 flutter run
+```
 
+## 👨‍💻 Author
 
-🎯 Future Enhancements
-Task reminders and notifications
-Due dates and deadlines
-Dark mode support
-Cloud synchronization
-Data backup and restore
-Advanced filtering and sorting
-
-👨‍💻 Author
-
-Pratyaksh Jain
-
-GitHub: https://github.com/PratyakshJain18
-
-⭐ Support
-
-If you found this project useful, consider giving it a star on GitHub.
+**Pratyaksh Jain**  
+_2nd Year, MNNIT Allahabad_
